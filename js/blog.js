@@ -12,6 +12,13 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.11.24',
+    title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（一）',
+    desc:  '腾讯云 ADP 前沿部署工程师 (FDE) 认证课程个人学习笔记',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/171193677',
+    tags:  ['学习', '笔记'],
+  },
+  {
     date:  '2026.11.14',
     title: 'Claude Code 面试高频核心考点图谱',
     desc:  'ClaudeCode核心架构由六大模块构成：AgentLoop实现任务驱动的推理-工具调用-验证闭环；代码检索优先使用Glob/Grep等原生工具…',
@@ -45,13 +52,6 @@ const POSTS = [
     desc:  'ClaudeCode通过快照机制（Checkpointing）实现代码状态可逆，结合定向压缩（Summarize/Rewind）精准管理上下文。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/169631446',
     tags:  ['Context', 'checkpoint快照'],
-  },
-  {
-    date:  '2026.10.31',
-    title: 'ClaudeCode有关记忆的全部知识点',
-    desc:  'ClaudeCode的FileCheckpointing通过文件级快照与对话状态绑定，实现修改前的自动备份与精准回滚，支持撤销操作。',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/169563441',
-    tags:  ['Memory', 'CLAUDE.md'],
   },
 ];
 /* SYNC:END */
