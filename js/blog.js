@@ -12,6 +12,13 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.11.26',
+    title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（二）',
+    desc:  '本文系统阐述了基于ADP平台构建智能体的全流程方法，涵盖方案判断、模式选择与实战落地。',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/171307325',
+    tags:  ['学习', '笔记'],
+  },
+  {
     date:  '2026.11.24',
     title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（一）',
     desc:  '腾讯云 ADP 前沿部署工程师 (FDE) 认证课程个人学习笔记',
@@ -45,13 +52,6 @@ const POSTS = [
     desc:  'CC的Hooks按自动化层级分为五类：工具授权、会话生命周期、用户交互、子代理协调与上下文管理，实现从调用拦截到权限管控的分层控制。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/169632447',
     tags:  ['ClaudeCode', 'Hooks'],
-  },
-  {
-    date:  '2026.10.31',
-    title: 'ClaudeCode的上下文工程知识点大全',
-    desc:  'ClaudeCode通过快照机制（Checkpointing）实现代码状态可逆，结合定向压缩（Summarize/Rewind）精准管理上下文。',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/169631446',
-    tags:  ['Context', 'checkpoint快照'],
   },
 ];
 /* SYNC:END */
