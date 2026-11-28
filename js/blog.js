@@ -16,7 +16,7 @@ const POSTS = [
     title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（二）',
     desc:  '本文系统阐述了基于ADP平台构建智能体的全流程方法，涵盖方案判断、模式选择与实战落地。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/171307325',
-    tags:  ['学习', '笔记'],
+    tags:  ['Agent开发平台', '实战练习'],
   },
   {
     date:  '2026.11.24',
