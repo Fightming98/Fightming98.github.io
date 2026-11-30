@@ -12,6 +12,20 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.11.29',
+    title: '基于 CentOS 搭建 WordPress 个人博客（操作记录）',
+    desc:  '本实验基于CentOS 6.8系统，通过yum命令搭建LNMP环境，依次安装并配置Nginx、MySQL、PHP-FPM，完成PHP环境验证。',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/171606616',
+    tags:  ['centos', 'linux'],
+  },
+  {
+    date:  '2026.11.29',
+    title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（三）',
+    desc:  '本文系统阐述智能体调试与评测的全流程方法，强调“边搭边测”与“批量验证”相结合的闭环机制。',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/171542332',
+    tags:  ['ADP平台学习', 'Agent调试'],
+  },
+  {
     date:  '2026.11.26',
     title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（二）',
     desc:  '本文系统阐述了基于ADP平台构建智能体的全流程方法，涵盖方案判断、模式选择与实战落地。',
@@ -38,20 +52,6 @@ const POSTS = [
     desc:  '本项目旨在构建一个可运行、可测试的多智能体代码审查系统，解决传统人工审查效率低、工具输出不可信等问题。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/170354956',
     tags:  ['AIAgent开发', '从0到1'],
-  },
-  {
-    date:  '2026.11.01',
-    title: 'ClaudeCode的Skill组件知识点大全',
-    desc:  'Agent在多Skill场景中通过语义理解与上下文匹配精准调用最优技能；CC决策依赖intent与context字段…',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/169748677',
-    tags:  ['ClaudeCode', 'Skills'],
-  },
-  {
-    date:  '2026.10.31',
-    title: 'ClaudeCode的权限管理+Hook钩子相关知识（强制约束）',
-    desc:  'CC的Hooks按自动化层级分为五类：工具授权、会话生命周期、用户交互、子代理协调与上下文管理，实现从调用拦截到权限管控的分层控制。',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/169632447',
-    tags:  ['ClaudeCode', 'Hooks'],
   },
 ];
 /* SYNC:END */
