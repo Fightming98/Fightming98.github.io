@@ -12,6 +12,13 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.11.30',
+    title: '斯坦福 STORM 学习法：用 AI 深度研究一个主题，构建自己的知识体系',
+    desc:  '本文探讨了为何使用AI学习仍难掌握知识，并提出借鉴斯坦福STORM框架的“STORM学习法”。',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/171663184',
+    tags:  ['人工智能', 'storm'],
+  },
+  {
     date:  '2026.11.29',
     title: '基于 CentOS 搭建 WordPress 个人博客（操作记录）',
     desc:  '本实验基于CentOS 6.8系统，通过yum命令搭建LNMP环境，依次安装并配置Nginx、MySQL、PHP-FPM，完成PHP环境验证。',
@@ -45,13 +52,6 @@ const POSTS = [
     desc:  'ClaudeCode核心架构由六大模块构成：AgentLoop实现任务驱动的推理-工具调用-验证闭环；代码检索优先使用Glob/Grep等原生工具…',
     url:   'https://blog.csdn.net/m0_59777389/article/details/170778296',
     tags:  ['ClaudeCode', 'Harness'],
-  },
-  {
-    date:  '2026.11.09',
-    title: '多智能体代码审计系统的技术选型讨论记录',
-    desc:  '本项目旨在构建一个可运行、可测试的多智能体代码审查系统，解决传统人工审查效率低、工具输出不可信等问题。',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/170354956',
-    tags:  ['AIAgent开发', '从0到1'],
   },
 ];
 /* SYNC:END */
