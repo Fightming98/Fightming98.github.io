@@ -12,6 +12,13 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.12.01',
+    title: '协作式并发：async/await协程',
+    desc:  'async/await是Python中用于定义和控制协程的语法，实现函数的暂停与恢复；asyncio是其运行时引擎，基于事件循环实现单线程协作式并发…',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/171724346',
+    tags:  ['Python', '异步编程'],
+  },
+  {
     date:  '2026.11.30',
     title: '斯坦福 STORM 学习法：用 AI 深度研究一个主题，构建自己的知识体系',
     desc:  '本文探讨了为何使用AI学习仍难掌握知识，并提出借鉴斯坦福STORM框架的“STORM学习法”。',
@@ -45,13 +52,6 @@ const POSTS = [
     desc:  '腾讯云 ADP 前沿部署工程师 (FDE) 认证课程个人学习笔记',
     url:   'https://blog.csdn.net/m0_59777389/article/details/171193677',
     tags:  ['学习', '笔记'],
-  },
-  {
-    date:  '2026.11.14',
-    title: 'Claude Code 面试高频核心考点图谱',
-    desc:  'ClaudeCode核心架构由六大模块构成：AgentLoop实现任务驱动的推理-工具调用-验证闭环；代码检索优先使用Glob/Grep等原生工具…',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/170778296',
-    tags:  ['ClaudeCode', 'Harness'],
   },
 ];
 /* SYNC:END */
