@@ -12,6 +12,13 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.12.03',
+    title: '并发编程：多线程、多进程，async / await 协程',
+    desc:  '本文系统梳理了Python并发编程的核心知识点，围绕多用户文件读写冲突问题，深入解析了GIL机制对多线程、多进程及异步IO的影响。',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/171711538',
+    tags:  ['Thread线程', 'ThreadPool'],
+  },
+  {
     date:  '2026.12.01',
     title: '协作式并发：async/await协程',
     desc:  'async/await是Python中用于定义和控制协程的语法，实现函数的暂停与恢复；asyncio是其运行时引擎，基于事件循环实现单线程协作式并发…',
@@ -45,13 +52,6 @@ const POSTS = [
     desc:  '本文系统阐述了基于ADP平台构建智能体的全流程方法，涵盖方案判断、模式选择与实战落地。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/171307325',
     tags:  ['Agent开发平台', '实战练习'],
-  },
-  {
-    date:  '2026.11.24',
-    title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（一）',
-    desc:  '腾讯云 ADP 前沿部署工程师 (FDE) 认证课程个人学习笔记',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/171193677',
-    tags:  ['学习', '笔记'],
   },
 ];
 /* SYNC:END */
