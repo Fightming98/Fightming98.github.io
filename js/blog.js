@@ -12,6 +12,13 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.12.06',
+    title: '使用FastAPI在生产环境中部署AI模型_学习记录',
+    desc:  '本文系统总结了使用FastAPI构建生产级AI API的关键实践：通过Pydantic实现请求/响应校验与结构化返回…',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/171905187',
+    tags:  ['FastAPI集成', 'Pydantic'],
+  },
+  {
     date:  '2026.12.03',
     title: '并发编程：多线程、多进程，async / await 协程',
     desc:  '本文系统梳理了Python并发编程的核心知识点，围绕多用户文件读写冲突问题，深入解析了GIL机制对多线程、多进程及异步IO的影响。',
@@ -45,13 +52,6 @@ const POSTS = [
     desc:  '本文系统阐述智能体调试与评测的全流程方法，强调“边搭边测”与“批量验证”相结合的闭环机制。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/171542332',
     tags:  ['ADP平台学习', 'Agent调试'],
-  },
-  {
-    date:  '2026.11.26',
-    title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（二）',
-    desc:  '本文系统阐述了基于ADP平台构建智能体的全流程方法，涵盖方案判断、模式选择与实战落地。',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/171307325',
-    tags:  ['Agent开发平台', '实战练习'],
   },
 ];
 /* SYNC:END */
