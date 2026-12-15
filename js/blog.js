@@ -12,6 +12,13 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.12.15',
+    title: 'shopflow电商后端项目学习笔记01',
+    desc:  '当在终端执行 uvicorn app.main:app --reload 命令后，以Debug的视角对后端代码的启动流程进行分析记录。',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/172029961',
+    tags:  ['学习', '笔记'],
+  },
+  {
     date:  '2026.12.06',
     title: '使用FastAPI在生产环境中部署AI模型_学习记录',
     desc:  '本文系统总结了使用FastAPI构建生产级AI API的关键实践：通过Pydantic实现请求/响应校验与结构化返回…',
@@ -45,13 +52,6 @@ const POSTS = [
     desc:  '本实验基于CentOS 6.8系统，通过yum命令搭建LNMP环境，依次安装并配置Nginx、MySQL、PHP-FPM，完成PHP环境验证。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/171606616',
     tags:  ['centos', 'linux'],
-  },
-  {
-    date:  '2026.11.29',
-    title: '腾讯云 ADP 前沿部署工程师 (FDE) 学习笔记（三）',
-    desc:  '本文系统阐述智能体调试与评测的全流程方法，强调“边搭边测”与“批量验证”相结合的闭环机制。',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/171542332',
-    tags:  ['ADP平台学习', 'Agent调试'],
   },
 ];
 /* SYNC:END */
