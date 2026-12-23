@@ -12,6 +12,13 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.12.22',
+    title: '理解FastAPI与Uvicorn',
+    desc:  '本文为学习FastAPI项目shopflow的启动流程笔记，梳理了Uvicorn、Starlette与FastAPI三者协作机制。',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/172570439',
+    tags:  ['FastAPI', 'Uvicorn'],
+  },
+  {
     date:  '2026.12.15',
     title: 'shopflow电商后端项目学习笔记01',
     desc:  '当在终端执行 uvicorn app.main:app --reload 命令后，以Debug的视角对后端代码的启动流程进行分析记录。',
@@ -45,13 +52,6 @@ const POSTS = [
     desc:  '本文探讨了为何使用AI学习仍难掌握知识，并提出借鉴斯坦福STORM框架的“STORM学习法”。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/171663184',
     tags:  ['人工智能', 'storm'],
-  },
-  {
-    date:  '2026.11.29',
-    title: '基于 CentOS 搭建 WordPress 个人博客（操作记录）',
-    desc:  '本实验基于CentOS 6.8系统，通过yum命令搭建LNMP环境，依次安装并配置Nginx、MySQL、PHP-FPM，完成PHP环境验证。',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/171606616',
-    tags:  ['centos', 'linux'],
   },
 ];
 /* SYNC:END */
