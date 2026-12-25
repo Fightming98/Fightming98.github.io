@@ -12,6 +12,20 @@
 /* SYNC:START */
 const POSTS = [
   {
+    date:  '2026.12.24',
+    title: 'shopflow电商后端项目学习笔记03',
+    desc:  '本文系统梳理了ShopFlow项目中HTTP请求的完整生命周期，涵盖从客户端发起请求到数据库事务提交的全流程。',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/172998145',
+    tags:  ['学习笔记', 'FastAPI框架'],
+  },
+  {
+    date:  '2026.12.24',
+    title: 'shopflow电商后端项目学习笔记02',
+    desc:  '本文详细解析了电商项目 shopflow 的核心安全与业务逻辑，涵盖登录认证、JWT签发校验、数据库密码哈希存储（Argon2id）、商品查询管理…',
+    url:   'https://blog.csdn.net/m0_59777389/article/details/172547836',
+    tags:  ['学习', '笔记'],
+  },
+  {
     date:  '2026.12.22',
     title: '理解FastAPI与Uvicorn',
     desc:  '本文为学习FastAPI项目shopflow的启动流程笔记，梳理了Uvicorn、Starlette与FastAPI三者协作机制。',
@@ -38,20 +52,6 @@ const POSTS = [
     desc:  '本文系统梳理了Python并发编程的核心知识点，围绕多用户文件读写冲突问题，深入解析了GIL机制对多线程、多进程及异步IO的影响。',
     url:   'https://blog.csdn.net/m0_59777389/article/details/171711538',
     tags:  ['Thread线程', 'ThreadPool'],
-  },
-  {
-    date:  '2026.12.01',
-    title: '协作式并发：async/await协程',
-    desc:  'async/await是Python中用于定义和控制协程的语法，实现函数的暂停与恢复；asyncio是其运行时引擎，基于事件循环实现单线程协作式并发…',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/171724346',
-    tags:  ['Python', '异步编程'],
-  },
-  {
-    date:  '2026.11.30',
-    title: '斯坦福 STORM 学习法：用 AI 深度研究一个主题，构建自己的知识体系',
-    desc:  '本文探讨了为何使用AI学习仍难掌握知识，并提出借鉴斯坦福STORM框架的“STORM学习法”。',
-    url:   'https://blog.csdn.net/m0_59777389/article/details/171663184',
-    tags:  ['人工智能', 'storm'],
   },
 ];
 /* SYNC:END */
